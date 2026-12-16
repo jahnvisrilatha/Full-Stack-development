@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> HTML and CSS Fundamentals</title>
+    <style>
+        p{
+            color:coral
+        }
+
+        #id1{
+            color:aquamarine;
+            font-size:34px;
+            font-weight:lighter;
+            font-family:Verdana, Tahoma, sans-serif;
+            padding :15px;
+        }
+        .list1{
+            color:rgb(7, 179, 7);
+            font-size:16px;
+            font-weight:normal;
+            font-family:sans-serif;
+            font-style:italic;
+            background-color: bisque;
+            text-decoration:underline
+        }
+        
+        .list2{
+            background-color:darkslategray;
+
+        }
+        a[href^="https"] {
+      text-decoration: none;
+      color:brown;
+      font-style:italic;
+    }
+    a:hover{
+       font-size:123px;
+       color:hotpink;
+    }
+    p::first-letter {
+  font-size: 28px;
+  font-weight: bold;
+  color: darkgreen;
+}
+ li:nth-child(even) {
+      background-color: deeppink;
+    }
+    h2::before{
+      content: "★ ";
+      color:blueviolet;
+    }
+    </style>
+</head>
+<body>
+    <div id ="id1">
+    <h1>LAB 1: CSS Selectors and Basic Styling</h1>
+    <h2>The heading tag 2 </h2>
+    <h3>The heading tag 3</h3>
+    <h5>The heading tag 5</h5>
+    <h6>The heading tag 6 </h6>
+    <br>
+    <p>The is paragraph 1.We wil be learning about the CSS selectors</p>
+   </div>
+    <p>In todays class we learned about the git undoing commits.The most commonly used undoing commands are git reset and the git revert</p>
+    <p>git reset:It is used to in local repository it simply undo the changes and the pointers will be chnaged to the previous commit</p>
+    <p>git revert:It is used if the files are pushed into the git hub repository</p>
+    <ul>List of git Commands
+        <li>Before merging
+        <ol class="list1">
+            <li>git init</li>
+            <li>git status</li>
+            <li>git add .</li>
+            <li>git commit</li>
+            <li>git push </li>
+            <li>git pull</li>
+            </ol>
+            </li>
+        
+                <li>
+                     <ol class="list2">
+            At mergeing 
+            <li>git branch</li>
+            <li> git merge</li>
+            <li>git branch -a</li>
+            <li>git reset</li>
+            <li>git revert</li>
+        </ol> 
+        </li>
+    </ul>
+    <a href="https://google.com" target="_blank">Google</a>
+    <br>
+    <a href="https://youtube.com" target="_self">Youtube</a>
+    <br>
+    <a href = "https://www.amazon.com/">amazon</a>
+    <br>
+    <a href="www.wikipedia.org">wikipedia</a>
+    <br>
+    <a href="www.geeksforgeeks.org">GreeksForGreeks</a>
+
+</body>
+
+</html>
