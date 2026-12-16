@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>CSS transitions and animations</title>
+        <style>
+            body {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                height: 100vh;
+                gap: 40px;
+                margin: 0;
+            }
+            .btn {
+                background-color:blue;
+                color: white;
+                border: none;
+                padding: 14px 28px;
+                font-size: 16px;
+                border-radius: 6px;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+            .btn:hover {
+                background-color: cornflowerblue;
+            }
+            @keyframes rotate {
+                from {
+                    transform: rotate(0deg);
+                }
+                to {
+                    transform: rotate(360deg);
+                }
+            }
+            .spinner {
+                width: 150px;
+                height: 150px;
+                animation: rotate 2s linear infinite;
+            }
+        </style>
+    </head>
+    <body>
+        <button class="btn">Hover Over Me</button>
+        <div class = "spinner">
+            <img src="data:image/jpeg;base64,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" alt="Spinning logo" width="80">
+        </div>
+    </body>
+</html>
